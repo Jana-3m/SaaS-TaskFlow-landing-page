@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 3</title>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+     <link rel="stylesheet" href="Task3.css">
+</head>
+
+<body>
+    <section class="sidebar">
+  <button class="toggle-btn" onclick="document.querySelector('.sidebar').classList.toggle('collapsed')">
+    <i class="fa fa-bars"></i>
+  </button>
+  <a href="#"><i class="fa fa-home"></i><span> Home</span></a>
+  <a href="#"><i class="fa fa-sign-in"></i><span> Login</span></a>
+  <a href="#"><i class="fa fa-user-plus"></i><span> Register</span></a>
+  <a href="#"><i class="fa fa-question"></i><span> FAQ</span></a>
+  <a href="#"><i class="fa fa-info-circle"></i><span> About</span></a>
+  <a href="#"><i class="fa fa-sign-out"></i><span> Logout</span></a>
+</section>
+
+    <div class="main">
+        <header>
+            <h1><span>TaskFlow</span></h1>
+            <p><span>Your ultimate task management tool.</span></p>
+        </header>
+        <button id="getStarted">Get Started</button>
+
+        <section class="features">
+            <h2>Features</h2>
+            <div class="feature">
+                <i class="fa fa-check-circle"></i>
+                <h3>Organize Tasks</h3>
+                <p>Keep your tasks organized with our intuitive interface.</p>
+            </div>
+            <div class="feature">
+                <i class="fa fa-clock-o"></i>
+                <h3>Time Management</h3>
+                <p>Track your time and stay productive with built-in timers.</p>
+            </div>
+            <div class="feature">
+                <i class="fa fa-users"></i>
+                <h3>Collaboration</h3>
+                <p>Work together with your team in real-time.</p>
+            </div>
+        </section>
+
+        <section class="pricing">
+            <h2>Pricing Options</h2>
+            <div class="price-option">
+                <h3>Regular</h3>
+                <p>$0/month</p>
+                <button>Subscribe</button>
+            </div>
+            <div class="price-option">
+                <h3>Pro</h3>
+                <p>$9.99/month</p>
+                <button>Subscribe</button>
+            </div>
+            <div class="price-option">
+                <h3>Team</h3>
+                <p>$29.99/month</p>
+                <button>Subscribe</button>
+            </div>
+        </section>
+
+        <section class="reviews">
+            <h2>What Our Users Say</h2>
+            <blockquote>"TaskFlow has transformed the way I manage my tasks!" - Jane Doe</blockquote>
+            <blockquote>"A must-have tool for anyone looking to boost productivity." - John Smith</blockquote>
+        </section>
+
+        <footer>
+            <p>&copy; 2025 TaskFlow. All rights reserved.</p>
+            <ul class="social-media">
+                <li><a href="https://www.facebook.com/"><i class="fa fa-facebook"></i></a></li>
+                <li><a href="https://x.com/"><i class="fa fa-twitter"></i></a></li>
+                <li><a href="https://www.instagram.com/"><i class="fa fa-instagram"></i></a></li>
+                <li><a href="https://www.linkedin.com/"><i class="fa fa-linkedin"></i></a></li>
+            </ul>
+            <p>Contact us at: <a href="mailto:inquiries@taskflow.org">inquiries@taskflow.org</a></p>
+        </footer>
+    </div>
+    <script src="Task3.js"defer></script>
+</body>
+</html>
